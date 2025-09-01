@@ -1,0 +1,37 @@
+Authorization required, but no authorization protocol specified
+Authorization required, but no authorization protocol specified
+Traceback (most recent call last):
+  File "/home/zzkevin/miniconda3/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/zzkevin/miniconda3/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/zzkevin/HeimdaLLM/xiexiu/experiments/distributed/transformer_exps/run_tc_exps/fedavg_main_tc.py", line 5, in <module>
+    import psutil
+ModuleNotFoundError: No module named 'psutil'
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/zzkevin/miniconda3/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/zzkevin/miniconda3/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/zzkevin/HeimdaLLM/xiexiu/experiments/distributed/transformer_exps/run_tc_exps/fedavg_main_tc.py", line 5, in <module>
+    import psutil
+ModuleNotFoundError: No module named 'psutil'
+Traceback (most recent call last):
+  File "/home/zzkevin/miniconda3/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/zzkevin/miniconda3/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/zzkevin/HeimdaLLM/xiexiu/experiments/distributed/transformer_exps/run_tc_exps/fedavg_main_tc.py", line 5, in <module>
+    import psutil
+ModuleNotFoundError: No module named 'psutil'
+--------------------------------------------------------------------------
+mpirun detected that one or more processes exited with non-zero status, thus causing
+the job to be terminated. The first process to do so was:
+
+  Process name: [[12808,1],0]
+  Exit code:    1
+--------------------------------------------------------------------------
