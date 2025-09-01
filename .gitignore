@@ -1,1 +1,3 @@
 fwdllm/fednlp_data.tar
+*.h5
+*.log
